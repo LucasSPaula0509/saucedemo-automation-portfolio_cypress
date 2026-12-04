@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","11931","Reset App State restaura os botões dos produtos","Carrinho de compras","2026-12-04","failed","2026-12-04","","","",""
+"","908","Carrinho lista os produtos adicionados","Carrinho de compras","2026-12-04","passed","2026-12-04","","","",""
+"","1210","Adicionar um produto ao carrinho pela lista de produtos","Carrinho de compras","2026-12-04","passed","2026-12-04","","","",""
